@@ -35,3 +35,28 @@ career-compass/
 ├── tailwind.config.js
 ├── vite.config.js
 └── README.md
+```
+
+
+## 🔧 System Design
+ Core Modules:
+- Tri-Core Input Panel: Captures user interests, skills, and values
+
+- Compass Visualization: Displays intersections dynamically
+
+- AI Prompt Engine: Sends structured prompts to OpenAI
+
+- Career Path Generator: Returns viable, fulfilling career options
+
+- Scenario Simulator: Tests alternate inputs and paths
+
+- Mentorship Matcher: Suggests relevant professionals and communities
+
+- Market Data Integrator: Displays job growth and salary trends
+
+## 🔐 Security & Permissions
+- Authenticated access via Firebase
+
+- Role-based access (user, mentor, admin)
+
+- Firestore rules scoped to user ID
